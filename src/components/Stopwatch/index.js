@@ -53,14 +53,14 @@ class Stopwatch extends Component {
               Start
             </button>
             <button
-              className="btn Stop"
+              className="btn stop"
               type="button"
               onClick={this.stopStopwatch}
             >
               Stop
             </button>
             <button
-              className="btn Reset"
+              className="btn reset"
               type="button"
               onClick={this.resetStopwatch}
             >
